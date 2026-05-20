@@ -1,0 +1,140 @@
+469:        </div>
+474:        </div>
+483:               </div>
+501:               </div>
+502:             </div>
+519:                  </div>
+531:                </div>
+568:                          </div>
+572:                          </div>
+573:                        </div>
+577:                          <div className="w-px h-4 bg-border mx-1"></div>
+579:                        </div>
+580:                      </div>
+582:                  </div>
+583:                </div>
+593:                    </div>
+594:                  </div>
+604:                      </div>
+607:                        <div className="w-24 h-32 rounded-md border border-border shadow-sm bg-background flex flex-col items-center justify-center absolute -top-4 -left-4"></div>
+608:                        <div className="w-24 h-32 rounded-md border border-border shadow-sm bg-background flex flex-col items-center justify-center absolute -top-2 -left-2"></div>
+612:                        </div>
+613:                      </div>
+614:                    </div>
+620:                    </div>
+621:                  </div>
+622:                </div>
+632:                    </div>
+633:                  </div>
+642:                      loading={<div className="flex justify-center p-8"><FileText className="animate-pulse text-primary opacity-50" size={32} /></div>}
+668:                            </div>
+671:                            </div>
+672:                          </div>
+674:                      </div>
+676:                  </div>
+677:                </div>
+687:                    </div>
+688:                  </div>
+698:                    </div>
+715:                      </div>
+719:                    </div>
+720:                  </div>
+721:                </div>
+731:                    </div>
+732:                  </div>
+748:                  </div>
+758:                          </div>
+759:                        </div>
+763:                          loading={<div className="flex justify-center p-8"><FileText className="animate-pulse text-primary opacity-50" size={32} /></div>}
+783:                                </div>
+789:                                </div>
+790:                              </div>
+792:                          </div>
+812:                          </div>
+825:                          </div>
+826:                        </div>
+830:                      </div>
+832:                  </div>
+833:                </div>
+843:                    </div>
+844:                  </div>
+863:                      </div>
+864:                    </div>
+887:                      </div>
+888:                    </div>
+889:                  </div>
+898:                        </div>
+899:                      </div>
+909:                      loading={<div className="flex justify-center p-8"><FileText className="animate-pulse text-primary opacity-50" size={32} /></div>}
+935:                              </div>
+941:                              </div>
+942:                            </div>
+945:                      </div>
+947:                  </div>
+948:                </div>
+958:                    </div>
+959:                  </div>
+973:                      </div>
+984:                        </div>
+994:                        </div>
+995:                      </div>
+1007:                        </div>
+1017:                        </div>
+1018:                      </div>
+1035:                        </div>
+1036:                      </div>
+1037:                    </div>
+1045:                             <div className="w-3/4 h-2 bg-black/50 mt-8 mx-auto rounded"></div>
+1046:                             <div className="w-5/6 h-2 bg-black/50 mt-4 mx-auto rounded"></div>
+1047:                             <div className="w-full h-2 bg-black/50 mt-4 mx-auto rounded"></div>
+1048:                             <div className="w-4/5 h-2 bg-black/50 mt-4 mx-auto rounded"></div>
+1049:                             <div className="w-3/4 h-2 bg-black/50 mt-8 mx-auto rounded"></div>
+1050:                             <div className="w-5/6 h-2 bg-black/50 mt-4 mx-auto rounded"></div>
+1051:                             <div className="w-full h-2 bg-black/50 mt-4 mx-auto rounded"></div>
+1052:                          </div>
+1065:                          </div>
+1066:                       </div>
+1067:                    </div>
+1068:                  </div>
+1077:                        </div>
+1078:                      </div>
+1082:                        loading={<div className="flex justify-center p-8"><FileText className="animate-pulse text-primary opacity-50" size={32} /></div>}
+1104:                                </div>
+1110:                                </div>
+1111:                              </div>
+1114:                        </div>
+1116:                    </div>
+1118:                </div>
+1128:                    </div>
+1129:                  </div>
+1172:                      </div>
+1198:                          </div>
+1216:                            </div>
+1234:                          </div>
+1235:                        </div>
+1244:                      </div>
+1261:                        </div>
+1265:                      </div>
+1289:                      </div>
+1290:                    </div>
+1291:                  </div>
+1323:                    </div>
+1337:                      </div>
+1344:                            </div>
+1351:                          </div>
+1358:                            </div>
+1365:                          </div>
+1367:                      </div>
+1368:                    </div>
+1370:                  </div>
+1387:                        loading={<div className="flex justify-center p-8"><FileText className="animate-pulse text-primary opacity-50" size={32} /></div>}
+1472:                            </div>
+1499:                            </div>
+1501:                        </div>
+1503:                    </div>
+1504:                  </div>
+1546:                  </div>
+1547:                </div>
+1548:              </div>
+1552:        </div>
+1564:        </div>

@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+PyPDF2
+pikepdf
+pillow
+python-multipart

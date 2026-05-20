@@ -1,0 +1,140 @@
+466:        <div>
+470:        <div className="flex items-center gap-4">
+478:        <div className="max-w-4xl mx-auto pb-32">
+480:             <div className="flex flex-col items-center justify-center p-16 rounded-2xl border border-border bg-surface shadow-xl">
+481:               <div className="p-4 rounded-full mb-6 bg-green-500/10 text-green-500">
+486:               <div className="flex gap-4">
+507:                <div
+517:                  <div className={`p-4 rounded-full mb-4 transition-colors duration-300 ${isDragActive ? "bg-primary/20" : "bg-surface group-hover:bg-primary/10"}`}>
+536:                <div className="mt-8">
+541:                  <div className="space-y-3">
+543:                      <div 
+558:                        <div className="flex items-center gap-4 overflow-hidden">
+560:                          <div className="w-12 h-16 overflow-hidden rounded-md border border-border shadow-sm flex items-center justify-center bg-background shrink-0 pointer-events-none">
+569:                          <div className="truncate pointer-events-none">
+574:                        <div className="flex items-center gap-2 opacity-50 group-hover:opacity-100 transition-opacity">
+577:                          <div className="w-px h-4 bg-border mx-1"></div>
+588:                <div className="mt-8 animate-in fade-in duration-300">
+589:                  <div className="flex items-center justify-between mb-6">
+591:                    <div className="flex gap-4">
+599:                  <div className="bg-surface border border-border rounded-xl p-8 flex flex-col items-center justify-center">
+600:                    <div className="flex items-center gap-8 opacity-70 mb-8">
+601:                      <div className="w-24 h-32 rounded-md border border-border shadow-sm bg-background flex flex-col items-center justify-center">
+606:                      <div className="relative">
+607:                        <div className="w-24 h-32 rounded-md border border-border shadow-sm bg-background flex flex-col items-center justify-center absolute -top-4 -left-4"></div>
+608:                        <div className="w-24 h-32 rounded-md border border-border shadow-sm bg-background flex flex-col items-center justify-center absolute -top-2 -left-2"></div>
+609:                        <div className="w-24 h-32 rounded-md border border-primary shadow-lg bg-background flex flex-col items-center justify-center relative">
+615:                    <div className="hidden">
+627:                <div className="mt-8 animate-in fade-in duration-300">
+628:                  <div className="flex items-center justify-between mb-2">
+630:                    <div className="flex gap-4">
+638:                  <div className="bg-surface border border-border rounded-xl p-8">
+642:                      loading={<div className="flex justify-center p-8"><FileText className="animate-pulse text-primary opacity-50" size={32} /></div>}
+644:                      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+646:                          <div 
+660:                            <div className="bg-background flex justify-center py-4 pointer-events-none transition-all">
+669:                            <div className="absolute top-2 right-2 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold bg-primary text-white shadow-md">
+682:                <div className="mt-8 animate-in fade-in duration-300">
+683:                  <div className="flex items-center justify-between mb-2">
+685:                    <div className="flex gap-4">
+693:                  <div className="bg-surface border border-border rounded-xl p-8 flex flex-col items-center justify-center">
+694:                    <div className="w-24 h-32 overflow-hidden rounded-md border border-border shadow-md flex items-center justify-center bg-background pointer-events-none mb-6">
+702:                    <div className="w-full max-w-sm">
+704:                      <div className="relative">
+726:                <div className="mt-8 animate-in fade-in duration-300">
+727:                  <div className="flex items-center justify-between mb-6">
+729:                    <div className="flex gap-4">
+735:                  <div className="flex gap-2 p-1 bg-surface border border-border rounded-lg w-fit mb-6">
+750:                  <div className="bg-surface border border-border rounded-xl p-8">
+753:                        <div className="flex justify-between items-center mb-6">
+755:                          <div className="flex gap-3">
+763:                          loading={<div className="flex justify-center p-8"><FileText className="animate-pulse text-primary opacity-50" size={32} /></div>}
+765:                          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+767:                              <div 
+775:                                <div className="bg-background flex justify-center py-4 pointer-events-none transition-all">
+784:                                <div className={`
+796:                      <div className="flex flex-col items-center justify-center py-12">
+800:                        <div className="flex items-center gap-6">
+801:                          <div>
+814:                          <div>
+838:                <div className="mt-8 animate-in fade-in duration-300">
+839:                  <div className="flex items-center justify-between mb-6">
+841:                    <div className="flex gap-4">
+847:                  <div className="flex flex-col sm:flex-row gap-6 mb-6">
+848:                    <div className="flex flex-col gap-2">
+850:                      <div className="flex gap-2 p-1 bg-surface border border-border rounded-lg w-fit">
+866:                    <div className="flex flex-col gap-2">
+868:                      <div className="flex gap-2 p-1 bg-surface border border-border rounded-lg w-fit">
+891:                  <div className="bg-surface border border-border rounded-xl p-8">
+893:                      <div className="flex justify-between items-center mb-6">
+895:                        <div className="flex gap-3">
+909:                      loading={<div className="flex justify-center p-8"><FileText className="animate-pulse text-primary opacity-50" size={32} /></div>}
+911:                      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+915:                            <div 
+924:                              <div 
+936:                              <div className={`
+953:                <div className="mt-8 animate-in fade-in duration-300">
+954:                  <div className="flex items-center justify-between mb-6">
+956:                    <div className="flex gap-4">
+961:                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+963:                    <div className="flex flex-col gap-6 bg-surface border border-border rounded-xl p-6">
+964:                      <div>
+975:                      <div className="grid grid-cols-2 gap-4">
+976:                        <div>
+985:                        <div>
+997:                      <div className="grid grid-cols-2 gap-4">
+998:                        <div>
+1008:                        <div>
+1020:                      <div>
+1022:                        <div className="flex gap-2 p-1 bg-background border border-border rounded-lg w-fit">
+1040:                    <div className="bg-surface border border-border rounded-xl p-6 flex flex-col items-center justify-center overflow-hidden relative">
+1042:                       <div className="relative mt-4 border border-border shadow-md bg-white w-[200px] h-[280px] overflow-hidden flex items-center justify-center pointer-events-none">
+1043:                          <div className="absolute inset-0 z-0 opacity-20">
+1045:                             <div className="w-3/4 h-2 bg-black/50 mt-8 mx-auto rounded"></div>
+1046:                             <div className="w-5/6 h-2 bg-black/50 mt-4 mx-auto rounded"></div>
+1047:                             <div className="w-full h-2 bg-black/50 mt-4 mx-auto rounded"></div>
+1048:                             <div className="w-4/5 h-2 bg-black/50 mt-4 mx-auto rounded"></div>
+1049:                             <div className="w-3/4 h-2 bg-black/50 mt-8 mx-auto rounded"></div>
+1050:                             <div className="w-5/6 h-2 bg-black/50 mt-4 mx-auto rounded"></div>
+1051:                             <div className="w-full h-2 bg-black/50 mt-4 mx-auto rounded"></div>
+1055:                          <div 
+1071:                    <div className="bg-surface border border-border rounded-xl p-8 mt-8">
+1072:                      <div className="flex justify-between items-center mb-6">
+1074:                        <div className="flex gap-3">
+1082:                        loading={<div className="flex justify-center p-8"><FileText className="animate-pulse text-primary opacity-50" size={32} /></div>}
+1084:                        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6">
+1088:                              <div 
+1096:                                <div className="bg-background flex justify-center py-4 pointer-events-none transition-all">
+1105:                                <div className={`
+1123:                <div className="mt-8 animate-in fade-in duration-300">
+1124:                  <div className="flex items-center justify-between mb-6">
+1126:                    <div className="flex gap-4">
+1131:                  <div className="flex flex-col lg:flex-row gap-8">
+1133:                    <div className="w-full lg:w-1/3 flex flex-col gap-6">
+1135:                      <div className="flex flex-wrap gap-2">
+1175:                      <div className="space-y-6 sticky top-6">
+1178:                      <div className="bg-surface border border-border rounded-xl p-5">
+1184:                          <div className="mb-4">
+1201:                        <div className="grid grid-cols-2 gap-4">
+1203:                            <div>
+1218:                          <div>
+1249:                      <div className="bg-surface border border-border rounded-xl p-5">
+1251:                        <div className="mb-4">
+1269:                    <div className="bg-surface border border-border rounded-xl p-5">
+1271:                      <div className="flex items-center justify-between">
+1295:                    <div className="mb-6">
+1328:                    <div className="bg-surface border border-border rounded-xl p-5 mb-6">
+1329:                      <div className="flex items-center justify-between mb-4">
+1338:                      <div className="space-y-2 max-h-40 overflow-y-auto">
+1340:                          <div key={ann.id} className="flex items-center justify-between p-2 bg-background rounded-lg">
+1341:                            <div className="flex items-center gap-2">
+1354:                          <div key={img.id} className="flex items-center justify-between p-2 bg-background rounded-lg">
+1355:                            <div className="flex items-center gap-2">
+1373:                  <div className="w-full lg:w-2/3 bg-surface border border-border rounded-xl p-6">
+1383:                    <div className="flex justify-center">
+1387:                        loading={<div className="flex justify-center p-8"><FileText className="animate-pulse text-primary opacity-50" size={32} /></div>}
+1389:                        <div 
+1438:                            <div
+1477:                            <div
+1507:                  <div 
+1556:        <div className="absolute bottom-0 left-0 right-0 p-6 bg-background/90 backdrop-blur-md border-t border-border flex justify-center z-20">
